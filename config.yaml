@@ -1,0 +1,20 @@
+# Training configuration
+batch_size: 16
+num_epochs: 20
+learning_rate: 0.0001
+image_size: 224
+num_classes: 2
+device: "cuda"
+
+# Model parameters
+backbone: "efficientnet_b0"
+d_model: 256
+nhead: 8
+num_layers: 2
+freeze_backbone: true
+
+# Paths
+train_dir: "/data/train"
+val_dir: "/data/val"
+test_dir: "/data/test"
+checkpoint_path: "/checkpoints/hybrid_best.pth"
